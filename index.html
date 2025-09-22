@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="conteiner">
+        <img src="./imgs/logo.png" alt="" id="logo">
+        <form action="">
+            <fieldset>
+                <label for="">Valor</label>
+                <input type="number" placeholder="0,00" id="valueInput">
+            </fieldset>
+            <fieldset>
+                <label for="">De</label>
+                <select name="" id="bfrCurrencySelect">
+                    <option value="initialChosse">Selecione a moeda</option>
+                    <option value="brl">Real Brasileiro</option>
+                    <option value="usd">Dolar Americano</option>
+                    <option value="eur">Euro</option>
+                    <option value="gbr">Libra Esterlina</option>
+                    <option value="cny">Yuan Chines</option>
+                    <option value="jpy">Iene Japones</option>
+                    <option value="arg">Peso Argentino</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <label for="">Para</label>
+                <select name="" id="aftCurrencySelect">
+                    <option value="initialChosse">Selecione a moeda</option>
+                    <option value="brl">Real Brasileiro</option>
+                    <option value="usd">Dolar Americano</option>
+                    <option value="eur">Euro</option>
+                    <option value="gbr">Libra Esterlina</option>
+                    <option value="cny">Yuan Chines</option>
+                    <option value="jpy">Iene Japones</option>
+                    <option value="arg">Peso Argentino</option>
+                </select>
+            </fieldset>
+            <button id="subBtn">Converter</button>
+            <div id="result" class="hidden">
+            
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
